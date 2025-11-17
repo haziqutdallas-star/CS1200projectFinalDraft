@@ -1,0 +1,8 @@
+{"email":"b@gmail.com","password":"$2b$10$NO9zYpRqeC91N55zGR1lr..g71ucM7SPGQMisABEsvuv4nukYQJz.","firstName":"1","lastName":"3","id":"979200ee-6828-403f-91d7-a6ff6a842202","authProvider":"local"}
+{"email":"d@gmail.com","password":"$2b$10$eVzOozsG2YuPHOLcUAviTuYJNOoNVO2bNHPe9cpVX.Ap.EPqQgpL.","firstName":"barry","lastName":"smith","id":"9157b67c-aa69-4114-a188-a7db20f268ab","authProvider":"local"}
+{"email":"youreagoober543201@gmail.com","password":"$2b$10$9MxF.sgL3ZSpn0bnS/wOeeGimGVhxwtkFccbE4VAj82niRQ1.SbWy","firstName":"Devon","lastName":"Triplett","id":"8a0c02c0-0a4a-4dc2-92ca-c08270e13dfe","authProvider":"local"}
+{"email":"e@gmail.com","password":"$2b$10$ntehZ9Qj0SDH68ILiuC9nepnz0WXta8O9eD5HSaMDykS4nGp/FUeG","firstName":"Andrew","lastName":"Burgerson","id":"4259bfd4-3544-4661-a17c-ee485dba4f8e","authProvider":"local"}
+{"email":"aa@domain.com","password":"$2b$10$XUBFrMJX2wrgg67uudJSM.aQXU3bY/lRxm.IhUPfEEvev/GQqANT6","firstName":"eee","lastName":"aaa","id":"6b496d51-82ff-4eee-b3d2-f232a24b4729","authProvider":"local"}
+{"email":"f@gmail.com","password":"$2b$10$aHAFRh6wgqhoTOqZI1J.DuZxHheqoRck9TL4aylbVQb38ZVe2TzCq","firstName":"billy","lastName":"bob","id":"e85f5b76-d260-47fd-8cc1-9bd2a2477596","authProvider":"local"}
+{"email":"c@gmail.com","password":"$2b$10$bpVnDG6YNA2vuPvttQdhKuU1OUMWs6SsEDk0mnJb8MG8ZkDV9v0qC","firstName":"Terry","lastName":"G","id":"97d20c31-22bf-45d1-8dc6-4c43c8add32c","authProvider":"local"}
+{"email":"a@gmail.com","password":"$2b$10$.h3tcvkq05YUv9xQbtvouOrJIsHPXohH93ddVPO8INjPk7af/p1xe","firstName":"Harold","lastName":"B","id":"1b24e5fd-d11d-450d-9d17-7b27978129a1","authProvider":"local"}
